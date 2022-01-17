@@ -36,3 +36,27 @@ Table 3: Objectives identified
 |4|Cups should be either of plastic or paper|
 ## Problem Definition Version 2.1:-
 Design a semi-automatic cup crushing machine which is able to do correct crushing process of either a paper or plastic cups.It should be portable and user-friendly.
+## 2.4 Identify Constraints 
+Step 1: Prepare a list of design constraints
+Table 4: Identified constraints
+|Sl.No|Constraints|
+|-----|-----------|
+|1|Machine should be around 5 kg|
+|2|Dimensions 24 cubic ft.|
+|3|Machine should crush 5 cups per minute|
+|4|Cost of the machine should be Rs 5000.|
+## Problem Definition Version 2.2:-
+Design a semi-automatic cup crushing machine which is able to do correct crushing process of either a paper or plastic cups.It should be portable and user-friendly.The machine must not exceed the volume of 24 cubic feet and weight less than 5 kg .It should be able to crush 5 cups per minute.The budget to build the machine should not exceed Rs 5000 and it should work for maximum hours continuously.
+## 2.5 Establish Function
+Step 1 : Prepare a list of design functions
+Table 5 : Identified Functions
+|Sl.No|Functions|
+|-----|---------|
+|1|Handle the cups|
+|2|Sense the cup for crushing|
+|3|Crush the cups|
+|4|Giving indication for start and end process|
+|5|Move the crushed cups to the dustbin.|
+## Problem Definition Version 2.3
+
+Design a semi-automatic cup crushing machine which is able to do correct crushing process of either a paper or plastic cups.It should be portable and user-friendly.The machine must not exceed the volume of 24 cubic feet and weight less than 5 kg .It should be able to crush 5 cups per minute.The budget to build the machine should not exceed Rs 5000 and it should work for maximum hours continuously. The machine should detect the presence of cups and initiate starting and ending process of crushing and alert the user upon sensing the cups. The machine should dispose of the crushed pieces in the dustbin.
