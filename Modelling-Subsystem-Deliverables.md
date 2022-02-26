@@ -28,6 +28,7 @@ Sensing Unit:
 ## 6.1.2 Flowchart of sensing unit
 
 
+![image](https://user-images.githubusercontent.com/97240564/155842653-57654fd7-e56a-48c0-bedf-9e21aee296e2.png)
 
 
 
