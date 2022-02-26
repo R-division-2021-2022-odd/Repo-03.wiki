@@ -1,0 +1,134 @@
+# 6.1 Subsystem 1:
+Sensing Unit:
+## 6.1.1 3D Model
+### CASING.
+
+
+
+### SENSING AREA.
+
+
+
+
+### MICRO-SERVO MOTOR.
+
+
+
+### L CLAMP.
+
+
+
+
+### CUP.
+
+
+
+
+
+## 6.1.2 Flowchart of sensing unit
+
+
+
+
+
+## 6.1.3 Circuit diagram for sensing unit
+
+
+
+
+
+
+
+  
+## 6.1.4 Bill of Materials for sensing unit 
+
+
+
+
+
+# 6.2 Subsystem 2:Crushing Unit:
+## 6.2.1 3D Model
+### PRESSING AREA.
+
+
+
+
+
+
+### DC MOTOR.
+
+
+
+
+
+
+### DC MOTOR HOLDER.
+
+
+
+
+
+
+
+
+### BLADE CONTAINER.
+
+
+
+
+
+## 6.2.2 Flowchart of crusing unit 
+
+
+
+
+
+
+## 6.2.3 Circuit diagram for pressing and crushing 
+
+
+
+
+
+## Bill of materials for crushing unit
+
+
+
+
+
+# 6.3 Subsystem 3:Interface Unit:
+# 6.3.1 3D MODEL
+### MODEL LEG
+
+
+
+
+
+### FLAP
+
+
+
+
+
+### LED INDICATOR.
+
+
+
+
+
+## 6.3.2 Circuit diagram for bottom flap
+
+
+
+
+## Bill of materials for interface unit 
+
+
+
+
+
+
+
+
+
+
