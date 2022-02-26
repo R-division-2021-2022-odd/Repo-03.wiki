@@ -97,7 +97,7 @@ Sensing Unit:
 
 
 # 6.3 Subsystem 3:Interface Unit:
-# 6.3.1 3D MODEL
+## 6.3.1 3D MODEL
 ### MODEL LEG
 
 
@@ -121,7 +121,7 @@ Sensing Unit:
 
 
 
-## Bill of materials for interface unit 
+## 6.3.4 Bill of materials for interface unit 
 
 
 
