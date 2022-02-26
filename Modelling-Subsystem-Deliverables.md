@@ -80,6 +80,7 @@ Sensing Unit:
 
 ## 6.2.2 Flowchart of crusing unit 
 
+![image](https://user-images.githubusercontent.com/97240564/155842670-0e1e8af9-358d-48b1-b455-3c9ec74c2d9e.png)
 
 
 
