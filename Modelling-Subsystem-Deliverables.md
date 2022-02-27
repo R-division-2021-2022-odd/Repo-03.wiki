@@ -34,6 +34,7 @@ Sensing Unit:
 
 ## 6.1.3 Circuit diagram for sensing unit
 
+![image](https://user-images.githubusercontent.com/97240564/155876414-cf1ebe84-0989-465d-81eb-1aaee6ec34f5.png)
 
 
 
