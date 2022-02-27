@@ -133,6 +133,7 @@ Sensing Unit:
 ## 6.3.4 Bill of materials for interface unit 
 
 
+![image](https://user-images.githubusercontent.com/97240564/155876349-170e1f03-e603-4e0d-9a68-4877ecbb0268.png)
 
 
 
