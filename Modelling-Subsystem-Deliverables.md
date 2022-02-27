@@ -25,6 +25,7 @@ Sensing Unit:
 
 ### CUP.
 
+![image](https://user-images.githubusercontent.com/97240564/155877174-03f4814a-0f98-463b-8add-c204898e58d3.png)
 
 
 
