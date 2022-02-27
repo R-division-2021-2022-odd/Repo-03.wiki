@@ -8,6 +8,7 @@ Sensing Unit:
 
 ### SENSING AREA.
 
+![image](https://user-images.githubusercontent.com/97240564/155877134-4b33915a-fec8-4c06-a124-68b91a8a7aab.png)
 
 
 
