@@ -43,6 +43,7 @@ Sensing Unit:
   
 ## 6.1.4 Bill of Materials for sensing unit 
 
+![image](https://user-images.githubusercontent.com/97240564/155876429-4e28b412-f67e-4594-8703-665b6865665c.png)
 
 
 
