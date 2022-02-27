@@ -89,6 +89,7 @@ Sensing Unit:
 
 ## 6.2.3 Circuit diagram for pressing and crushing 
 
+![image](https://user-images.githubusercontent.com/97240564/155873545-e3272f20-8ee8-4760-9c75-1f8c45700273.png)
 
 
 
