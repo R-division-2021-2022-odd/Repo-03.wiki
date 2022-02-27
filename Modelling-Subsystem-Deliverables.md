@@ -65,6 +65,7 @@ Sensing Unit:
 
 ### DC MOTOR HOLDER.
 
+![image](https://user-images.githubusercontent.com/97240564/155873332-a72395a0-a54d-4c05-9e48-5c45db85a64f.png)
 
 
 
