@@ -14,6 +14,7 @@ Sensing Unit:
 
 ### MICRO-SERVO MOTOR.
 
+![image](https://user-images.githubusercontent.com/97240564/155877149-9700af06-9666-4913-ab9e-eeb6d36400e9.png)
 
 
 ### L CLAMP.
