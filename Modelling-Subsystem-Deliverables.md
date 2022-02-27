@@ -43,7 +43,6 @@ Sensing Unit:
   
 ## 6.1.4 Bill of Materials for sensing unit 
 
-![image](https://user-images.githubusercontent.com/97240564/155876429-4e28b412-f67e-4594-8703-665b6865665c.png)
 
 
 
@@ -98,8 +97,6 @@ Sensing Unit:
 
 ## Bill of materials for crushing unit
 
-![image](https://user-images.githubusercontent.com/97240564/155873576-b95f4727-61c1-4971-8ff1-982bdc864025.png)
-
 
 
 
@@ -135,7 +132,6 @@ Sensing Unit:
 ## 6.3.4 Bill of materials for interface unit 
 
 
-![image](https://user-images.githubusercontent.com/97240564/155876349-170e1f03-e603-4e0d-9a68-4877ecbb0268.png)
 
 
 
