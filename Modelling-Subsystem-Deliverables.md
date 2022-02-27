@@ -2,6 +2,7 @@
 Sensing Unit:
 ## 6.1.1 3D Model
 ### CASING.
+![image](https://user-images.githubusercontent.com/97240564/155877067-31ae4874-1c9c-4567-9e8b-a7d7b787b53a.png)
 
 
 
