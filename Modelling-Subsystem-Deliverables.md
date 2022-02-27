@@ -39,7 +39,6 @@ Sensing Unit:
 
 
 
-
   
 ## 6.1.4 Bill of Materials for sensing unit 
 
