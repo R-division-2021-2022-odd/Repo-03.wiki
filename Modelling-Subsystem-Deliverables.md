@@ -118,6 +118,7 @@ Sensing Unit:
 
 
 ### LED INDICATOR.
+![image](https://user-images.githubusercontent.com/97240564/155876305-6cbd9295-2ceb-420c-9b64-a966f7d0545c.png)
 
 
 
