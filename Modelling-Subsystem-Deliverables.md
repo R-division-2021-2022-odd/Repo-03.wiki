@@ -105,6 +105,7 @@ Sensing Unit:
 ## 6.3.1 3D MODEL
 ### MODEL LEG
 
+![image](https://user-images.githubusercontent.com/97240564/155876246-af9babae-c377-4e2e-a839-0adafde90dcc.png)
 
 
 
