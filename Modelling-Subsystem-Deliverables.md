@@ -125,6 +125,7 @@ Sensing Unit:
 
 
 ## 6.3.2 Circuit diagram for bottom flap
+![image](https://user-images.githubusercontent.com/97240564/155876325-bd9299d5-ad8c-4ba9-b501-6fa2d0f0c098.png)
 
 
 
