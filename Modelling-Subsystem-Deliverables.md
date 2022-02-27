@@ -96,6 +96,7 @@ Sensing Unit:
 
 ## Bill of materials for crushing unit
 
+![image](https://user-images.githubusercontent.com/97240564/155873576-b95f4727-61c1-4971-8ff1-982bdc864025.png)
 
 
 
